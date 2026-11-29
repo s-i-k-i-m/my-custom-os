@@ -39,6 +39,9 @@
 به لینوکس یا WSL با `gcc`، `make`، `cpio`، `gzip` و `wget` نیاز دارد.
 
 ```bash
+git clone https://github.com/bhnamnmazyan-max/my-custom-os.git
+cd my-custom-os
+
 sudo apt install build-essential cpio gzip wget
 ./build.sh
 ```
@@ -84,4 +87,4 @@ my-custom-os/
 
 ## 📄 مجوز
 
-هنوز فایل مجوز ندارد — قبل از انتشار یکی اضافه کن.
+هنوز فایل مجوز ندارد — یکی اضافه کن (MIT یا Apache-2.0 انتخاب خوبی است).

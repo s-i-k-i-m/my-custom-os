@@ -40,6 +40,9 @@ The result is a ~1 MB userspace that boots in under a second and drops you into 
 Requires Linux or WSL with `gcc`, `make`, `cpio`, `gzip`, `wget`.
 
 ```bash
+git clone https://github.com/bhnamnmazyan-max/my-custom-os.git
+cd my-custom-os
+
 sudo apt install build-essential cpio gzip wget
 ./build.sh
 ```
@@ -85,4 +88,4 @@ my-custom-os/
 
 ## 📄 License
 
-No license file yet — add one before publishing.
+No license file yet — consider adding one (MIT or Apache-2.0 are good defaults).
