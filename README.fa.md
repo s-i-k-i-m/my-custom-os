@@ -39,7 +39,7 @@
 به لینوکس یا WSL با `gcc`، `make`، `cpio`، `gzip` و `wget` نیاز دارد.
 
 ```bash
-git clone https://github.com/bhnamnmazyan-max/my-custom-os.git
+git clone https://github.com/s-i-k-i-m/my-custom-os.git
 cd my-custom-os
 
 sudo apt install build-essential cpio gzip wget
